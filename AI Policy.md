@@ -21,7 +21,7 @@ The time of reviewers is limited. Therefore:
 * Keep generated text as short as possible.
 * Include evidence where applicable, e.g., a link to source code or a test case.
 * Keep each issue or pull request focused on a single problem or change.
-* Learn from review feedback. If you use AI tools, consider updating their instructions or configuration based on the feedback you receive so that the same mistakes are not repeated.
+* Learn from review feedback. If you use AI tools, update their instructions or configuration based on the feedback you receive so that the same mistakes are not repeated.
 
 ### Disclose AI use
 
