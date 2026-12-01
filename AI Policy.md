@@ -36,7 +36,7 @@ Your proposed changes to Living Standards remain subject to the [IPR Policy](./I
 
 ### Protect confidential information
 
-Do not input personally identifiable information, confidential materials, or other sensitive data into AI tools.
+Do not input personally identifiable information, confidential materials, or other sensitive data into AI tools. (Meeting transcripts are an exception; see next section.)
 
 ## Meetings
 
