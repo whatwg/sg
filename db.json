@@ -27,8 +27,7 @@
           "review_draft_schedule": [
             6,
             12
-          ],
-          "twitter": "compatstandard"
+          ]
         }
       ]
     },
@@ -79,8 +78,7 @@
           "review_draft_schedule": [
             6,
             12
-          ],
-          "twitter": "consolelog"
+          ]
         }
       ]
     },
@@ -111,8 +109,7 @@
           "review_draft_schedule": [
             6,
             12
-          ],
-          "twitter": "thedomstandard"
+          ]
         }
       ]
     },
@@ -143,8 +140,7 @@
           "review_draft_schedule": [
             6,
             12
-          ],
-          "twitter": "encodings"
+          ]
         }
       ]
     },
@@ -175,8 +171,7 @@
           "review_draft_schedule": [
             4,
             10
-          ],
-          "twitter": "cookiestoreapi"
+          ]
         },
         {
           "name": "Fetch",
@@ -193,8 +188,7 @@
           "review_draft_schedule": [
             6,
             12
-          ],
-          "twitter": "fetchstandard"
+          ]
         }
       ]
     },
@@ -225,8 +219,7 @@
           "review_draft_schedule": [
             1,
             7
-          ],
-          "twitter": "fullscreenapi"
+          ]
         }
       ]
     },
@@ -287,8 +280,7 @@
           "review_draft_schedule": [
             1,
             7
-          ],
-          "twitter": "htmlstandard"
+          ]
         },
         {
           "name": "WebSockets",
@@ -305,8 +297,7 @@
           "review_draft_schedule": [
             3,
             9
-          ],
-          "twitter": "whatsockets"
+          ]
         }
       ]
     },
@@ -342,8 +333,7 @@
           "review_draft_schedule": [
             1,
             7
-          ],
-          "twitter": "infrastandard"
+          ]
         }
       ]
     },
@@ -374,8 +364,7 @@
           "review_draft_schedule": [
             1,
             7
-          ],
-          "twitter": "mimesniff"
+          ]
         }
       ]
     },
@@ -406,8 +395,7 @@
           "review_draft_schedule": [
             1,
             7
-          ],
-          "twitter": "notifyapi"
+          ]
         }
       ]
     },
@@ -443,8 +431,7 @@
           "review_draft_schedule": [
             5,
             11
-          ],
-          "twitter": ""
+          ]
         },
         {
           "name": "WebHID",
@@ -461,8 +448,7 @@
           "review_draft_schedule": [
             5,
             11
-          ],
-          "twitter": ""
+          ]
         },
         {
           "name": "WebNFC",
@@ -479,8 +465,7 @@
           "review_draft_schedule": [
             5,
             11
-          ],
-          "twitter": ""
+          ]
         },
         {
           "name": "WebSerial",
@@ -497,8 +482,7 @@
           "review_draft_schedule": [
             5,
             11
-          ],
-          "twitter": ""
+          ]
         },
         {
           "name": "WebUSB",
@@ -515,8 +499,7 @@
           "review_draft_schedule": [
             5,
             11
-          ],
-          "twitter": ""
+          ]
         }
       ]
     },
@@ -547,8 +530,7 @@
           "review_draft_schedule": [
             2,
             8
-          ],
-          "twitter": "quirksstandard"
+          ]
         }
       ]
     },
@@ -579,8 +561,7 @@
           "review_draft_schedule": [
             3,
             9
-          ],
-          "twitter": "whatfilesystem"
+          ]
         },
         {
           "name": "Storage",
@@ -597,8 +578,7 @@
           "review_draft_schedule": [
             2,
             8
-          ],
-          "twitter": "storagestandard"
+          ]
         }
       ]
     },
@@ -629,8 +609,7 @@
           "review_draft_schedule": [
             4,
             10
-          ],
-          "twitter": "compressionapi"
+          ]
         },
         {
           "name": "Streams",
@@ -662,8 +641,7 @@
           "review_draft_schedule": [
             2,
             8
-          ],
-          "twitter": "streamsstandard"
+          ]
         }
       ]
     },
@@ -694,8 +672,7 @@
           "review_draft_schedule": [
             3,
             9
-          ],
-          "twitter": "testutils"
+          ]
         }
       ]
     },
@@ -726,8 +703,7 @@
           "review_draft_schedule": [
             2,
             8
-          ],
-          "twitter": "urlstandard"
+          ]
         },
         {
           "name": "URL Pattern",
@@ -754,8 +730,7 @@
           "review_draft_schedule": [
             3,
             9
-          ],
-          "twitter": "urlpatterns"
+          ]
         }
       ]
     },
@@ -796,8 +771,7 @@
           "review_draft_schedule": [
             3,
             9
-          ],
-          "twitter": "webidl"
+          ]
         }
       ]
     },
@@ -828,8 +802,7 @@
           "review_draft_schedule": [
             2,
             8
-          ],
-          "twitter": "xhrstandard"
+          ]
         }
       ]
     }
